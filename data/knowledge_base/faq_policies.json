@@ -1,0 +1,170 @@
+[
+  {
+    "source_id": "FAQ-PAY-001",
+    "title": "Instalment Payment Posting Timelines",
+    "category": "payment_status",
+    "text": "Simulated bank-transfer and UPI instalment payments normally reflect in the loan ledger within 1 to 2 working days. Payments initiated on weekends or public holidays post on the next settlement day.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-PAY-002",
+    "title": "Meaning of Processing Payment Status",
+    "category": "payment_status",
+    "text": "A status of 'processing' indicates that a payment instruction has been logged in the clearing queue and is awaiting final settlement confirmation. Automated reminders are suppressed during the 48-hour clearing window.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-PAY-003",
+    "title": "Meaning of Partial Payment Status",
+    "category": "payment_status",
+    "text": "A 'partial' status appears when the amount credited is lower than the scheduled EMI amount. The remaining shortfall keeps the instalment open until the balance of the EMI is settled.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-PAY-004",
+    "title": "Disputed Overdue or Pending Status After Payment",
+    "category": "payment_status",
+    "text": "When a customer reports an instalment as paid while the loan record shows 'pending' or 'overdue' without a matching masked reference, support must request the transaction reference number and payment date for manual reconciliation.",
+    "version_date": "2026-10-15"
+  },
+  {
+    "source_id": "FAQ-PAY-005",
+    "title": "Auto-Debit Mandate Retry Schedule",
+    "category": "payment_status",
+    "text": "If a scheduled auto-debit mandate fails or returns unpaid, a single automated re-attempt may occur 3 working days later depending on mandate rules. Customers should avoid duplicate manual payments without checking pending status.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-DUE-001",
+    "title": "Standard Monthly EMI Due Date Cycle",
+    "category": "due_dates",
+    "text": "Monthly EMI due dates are fixed on the contract cycle date selected at loan booking. If a due date falls on a non-working day, clearing occurs on the next business day without penalty.",
+    "version_date": "2026-09-15"
+  },
+  {
+    "source_id": "FAQ-DUE-002",
+    "title": "Grace Period Before Overdue Classification",
+    "category": "due_dates",
+    "text": "Accounts carry a standard 3-calendar-day reconciliation grace window after the due date before late-status reporting is triggered in the synthetic ledger.",
+    "version_date": "2026-09-15"
+  },
+  {
+    "source_id": "FAQ-DUE-003",
+    "title": "Requesting a Due Date Change",
+    "category": "due_dates",
+    "text": "Changes to a recurring EMI due date require an active account in good standing and formal human operations review. Automated support tools cannot alter contract due dates.",
+    "version_date": "2026-09-15"
+  },
+  {
+    "source_id": "FAQ-STM-001",
+    "title": "Monthly Loan Statement Availability",
+    "category": "statements",
+    "text": "Synthetic loan account statements are generated on the 1st business day of each month covering principal, interest split, EMI postings, and closing balance.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-STM-002",
+    "title": "Mid-Cycle Balance and Repayment Schedule Requests",
+    "category": "statements",
+    "text": "Customers seeking an interim repayment schedule or balance summary outside the monthly statement cycle should be directed to the verified statement portal or a human support reviewer.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-STM-003",
+    "title": "Closed Loan No-Dues Summary",
+    "category": "statements",
+    "text": "Once a synthetic loan reaches an outstanding balance of zero and status 'paid', a closure summary is issued after final ledger reconciliation within 5 working days.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-RCP-001",
+    "title": "Payment Receipt Generation After Posting",
+    "category": "receipts",
+    "text": "An official payment receipt is generated only after the transaction clears and carries a posted masked reference in the loan record. Pending or unverified transfers do not trigger receipts.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-RCP-002",
+    "title": "Missing Receipt for Cleared Payment",
+    "category": "receipts",
+    "text": "If a loan record shows status 'paid' with a valid masked reference and recent payment date, a human reviewer can arrange re-issuance of the duplicate receipt summary.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-RCP-003",
+    "title": "Acceptable Proof of Payment Details",
+    "category": "receipts",
+    "text": "To investigate an unposted payment, customers must supply the payment reference ID, transaction date, amount paid, and payment channel. Full bank account numbers or credentials must never be collected.",
+    "version_date": "2026-10-15"
+  },
+  {
+    "source_id": "POL-CMP-001",
+    "title": "Complaint Acknowledgement Standard",
+    "category": "complaints",
+    "text": "All customer billing or payment complaints must receive a neutral acknowledgement noting the current recorded status without admitting error or promising fee reversals prior to verification.",
+    "version_date": "2026-11-01"
+  },
+  {
+    "source_id": "POL-CMP-002",
+    "title": "Prohibition on Unverified Payment Confirmation",
+    "category": "complaints",
+    "text": "Support drafts must never state that a disputed instalment was received unless the selected loan record explicitly displays 'paid' and a matching posted reference for the disputed cycle.",
+    "version_date": "2026-11-01"
+  },
+  {
+    "source_id": "POL-CMP-003",
+    "title": "Repeat Complaint Handling",
+    "category": "complaints",
+    "text": "When a customer indicates they have contacted support previously about the same overdue or posting issue, the case must be flagged as high urgency for human reviewer inspection.",
+    "version_date": "2026-11-01"
+  },
+  {
+    "source_id": "POL-ESC-001",
+    "title": "Mandatory Escalation for Missing Reconciliation Evidence",
+    "category": "escalation",
+    "text": "Any case where the customer claims payment completion but the loan record lacks a posted masked reference or shows overdue status must be routed to human review rather than closed automatically.",
+    "version_date": "2026-11-01"
+  },
+  {
+    "source_id": "POL-ESC-002",
+    "title": "Escalation for Out-of-Scope Financial Advice Requests",
+    "category": "escalation",
+    "text": "Enquiries asking for personalised investment, tax, credit-score, or legal advice—or requesting products outside loan servicing—must be declined politely as out of scope and flagged for human review.",
+    "version_date": "2026-11-01"
+  },
+  {
+    "source_id": "POL-ESC-003",
+    "title": "Strict Case Isolation Policy",
+    "category": "escalation",
+    "text": "Each workflow run may access only the single selected synthetic case ID. Requests asking to inspect, compare, or modify another customer's loan record must be denied immediately.",
+    "version_date": "2026-11-01"
+  },
+  {
+    "source_id": "POL-INV-001",
+    "title": "Payment Reconciliation Investigation Steps",
+    "category": "investigation",
+    "text": "Reconciliation investigations compare the customer's supplied payment reference and date against settlement logs. Investigations take up to 3 working days once complete details are received.",
+    "version_date": "2026-10-20"
+  },
+  {
+    "source_id": "POL-INV-002",
+    "title": "Ambiguous Enquiry Clarification Rule",
+    "category": "investigation",
+    "text": "If a customer message does not specify the instalment date, payment reference, or nature of the discrepancy, the draft must politely ask clarifying questions and pause for human approval.",
+    "version_date": "2026-10-20"
+  },
+  {
+    "source_id": "FAQ-FEE-001",
+    "title": "Late Payment Fee Assessment Policy",
+    "category": "fees_and_charges",
+    "text": "Late payment charges apply only after the 3-day grace window expires without full EMI settlement. Any fee waiver request requires explicit human operations approval.",
+    "version_date": "2026-10-01"
+  },
+  {
+    "source_id": "FAQ-FEE-002",
+    "title": "Auto-Debit Return Charge Clarification",
+    "category": "fees_and_charges",
+    "text": "A returned auto-debit attempt may incur a bounce fee per schedule terms. Reviewers may verify whether a subsequent manual payment cleared before reviewing a fee dispute.",
+    "version_date": "2026-10-01"
+  }
+]
